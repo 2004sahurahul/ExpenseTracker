@@ -63,3 +63,4 @@ CREATE DATABASE expense_tracker;
 
 Feel free to fork the repo, submit issues, or create pull requests.  
 Maintain the project structure and coding style.
+"# ExpenseTracker" 
